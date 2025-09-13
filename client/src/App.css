@@ -1,0 +1,104 @@
+/* Basic body and container styling to center the page */
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.App {
+  text-align: center;
+  padding: 40px 20px;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+/* Styles for the animation placeholder */
+.animation-placeholder {
+  height: 400px;
+  background-color: #e0e0e0;
+  border: 1px dashed #b0b0b0;
+  margin: 40px auto;
+  max-width: 600px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-style: italic;
+  color: #777;
+}
+
+/* General heading and paragraph styles */
+h1 {
+  font-size: 2.5rem;
+  color: #333;
+  margin-bottom: 20px;
+}
+
+h2 {
+  font-size: 1.8rem;
+  color: #555;
+  border-bottom: 2px solid #ccc;
+  padding-bottom: 5px;
+  margin-top: 50px;
+}
+
+p {
+  font-size: 1.1rem;
+  color: #666;
+  line-height: 1.6;
+}
+
+/* Styles for the links section */
+.links-section {
+  display: flex;
+  justify-content: center;
+  gap: 60px;
+  margin-top: 40px;
+}
+
+.links-section a {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-decoration: none;
+  color: #007bff;
+  transition: transform 0.3s ease;
+}
+
+.links-section a:hover {
+  transform: translateY(-5px);
+  color: #0056b3;
+}
+
+.links-section span {
+  margin-top: 10px;
+  font-size: 1rem;
+}
+
+/* Styles for the quote section */
+.quote-section {
+  margin-top: 50px;
+  font-style: italic;
+  font-size: 1.2rem;
+  border-left: 4px solid #007bff;
+  padding-left: 20px;
+  text-align: left;
+}
+
+.founder-name {
+  text-align: right;
+  font-style: normal;
+  color: #444;
+}
+
+/* Styles for the contact section */
+.contact-section {
+  margin-top: 50px;
+  text-align: left;
+}
+
+.contact-section p {
+  margin: 5px 0;
+}
